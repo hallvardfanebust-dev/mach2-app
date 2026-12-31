@@ -2,52 +2,133 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- Only the site's own files may be loaded, and no script at all. Must come first. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mach 2 — Support</title>
-<style>
-  :root { color-scheme: light dark; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    line-height: 1.6; max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 5rem;
-    color: #1c1c1e; background: #fff;
-  }
-  @media (prefers-color-scheme: dark) { body { color: #eaeaea; background: #121214; } a { color: #6fa8ff; } }
-  h1 { font-size: 2rem; margin-bottom: .25rem; }
-  h2 { font-size: 1.2rem; margin-top: 2.25rem; }
-  h3 { font-size: 1rem; margin-top: 1.5rem; margin-bottom: .25rem; }
-  .tagline { color: #6b6b70; margin-top: 0; font-size: 1.05rem; }
-  footer { margin-top: 4rem; font-size: .85rem; color: #6b6b70; border-top: 1px solid #d8d8dc; padding-top: 1rem; }
-</style>
+<title>Mach 2 – times tables app: learn them by heart</title>
+<meta name="description" content="A free app for iPhone, iPad and Mac that helps children, teens and adults learn their times tables by heart. No ads and no account.">
+<meta name="theme-color" content="#05031A">
+<link rel="canonical" href="https://app.mach2.no/">
+<link rel="alternate" hreflang="en" href="https://app.mach2.no/">
+<link rel="alternate" hreflang="nb" href="https://app.mach2.no/norsk.html">
+<link rel="alternate" hreflang="x-default" href="https://app.mach2.no/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://app.mach2.no/">
+<meta property="og:title" content="Mach 2 – times tables app: learn them by heart">
+<meta property="og:description" content="A free app for iPhone, iPad and Mac that helps children, teens and adults learn their times tables by heart. No ads and no account.">
+<meta property="og:image" content="https://app.mach2.no/bilder/del-en.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="bilder/ikon.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<h1>Mach 2</h1>
-<p class="tagline">A times-table game for iPhone, iPad and Mac. The goal is to answer any problem in under two seconds. Support and contact.</p>
-
-<h2>Get in touch</h2>
-<p>Questions and bug reports are welcome at
-<a href="mailto:mach2.support@gmail.com">mach2.support@gmail.com</a>.
-If you are reporting a problem, please mention your device and its iOS, iPadOS or macOS version. How we handle your email is described in the privacy policy.</p>
-
-<h2>Common questions</h2>
-
-<h3>Why can I not find “Answer with Your Voice”?</h3>
-<p>It needs an iPhone or iPad with iOS or iPadOS 26 or later, with the device’s language set to one of the app’s 18 languages. It is not available on Mac.</p>
-
-<h3>Why do I see a microphone with a warning sign and “Use the keys”?</h3>
-<p>It means Mach 2 could not use the microphone in this round, so it cannot hear spoken answers. The round goes on as usual: answer with the keys. The time is the same. The next round tries the microphone again.</p>
-<p>This can happen if Mach 2 does not have access to the microphone, if another app or a call is using the sound, or if the sound stopped during the round and could not start again.</p>
-<p>For parents: in the device’s Settings, under Privacy &amp; Security → Microphone, check that Mach 2 is turned on. End any call or app that uses the microphone, and start a new round.</p>
-
+<header class="top">
+  <span class="brand"><img src="bilder/ikon.png" width="40" height="40" alt="">Mach 2</span>
+  <nav aria-label="Language"><a href="norsk.html" lang="nb" hreflang="nb">Norsk</a></nav>
+</header>
+<main>
+<section class="hero">
+  <div>
+    <h1>Learn your times tables by heart</h1>
+    <p class="lead">Mach 2 is a times tables app for iPhone, iPad and Mac. The game helps you learn your times tables by heart, so you know the answers without having to work them out.</p>
+    <!-- Apple's own badge, unchanged: at least 40 high, a quarter of its height free on every side, once per page. -->
+    <p><a class="badge" href="https://apps.apple.com/app/id6826556616"><img src="bilder/app-store-en.svg" width="180" height="60" alt="Download on the App Store"></a></p>
+    <p class="under">The regular times tables, up to 10 × 10, are free. No ads. No account.</p>
+  </div>
+  <!-- Levels stands here on a wide screen and in the row below on a narrow one. The other is display: none, so VoiceOver reads it once. -->
+  <figure class="wide"><img src="bilder/en-levels.jpg" width="603" height="1311" alt="Screenshot of Levels: a path of numbered levels, the buttons “Practice” and “Next Level”, and the player Nora with a 7-day streak."><figcaption><strong>Levels:</strong> shows how far you’ve come.</figcaption></figure>
+</section>
+<section aria-labelledby="shots"><h2 id="shots">What it looks like</h2>
+<div class="shots">
+<figure><img src="bilder/en-runde.jpg" width="603" height="1311" alt="Screenshot of a round: the problem 7 × 7, a bar that shows the time, and number keys. 7 of 25 problems are done."><figcaption><strong>A round:</strong> multiplication against the clock.</figcaption></figure>
+<figure class="narrow"><img src="bilder/en-levels.jpg" width="603" height="1311" alt="Screenshot of Levels: a path of numbered levels, the buttons “Practice” and “Next Level”, and the player Nora with a 7-day streak."><figcaption><strong>Levels:</strong> shows how far you’ve come.</figcaption></figure>
+<figure><img src="bilder/en-kart.jpg" width="603" height="1311" alt="Screenshot of the Mastery Map: a grid where most squares are green, and under it a graph showing that 68 problems are mastered."><figcaption><strong>The Mastery Map:</strong> one square for each problem. Green means mastered. Pink means it needs more practice.</figcaption></figure>
+</div>
+<figure class="mac"><img src="bilder/en-mac.jpg" width="1600" height="1000" alt="Screenshot of a round on Mac: the problem 6 × 9 on the left and number keys on the right."><figcaption><strong>On Mac:</strong> answer with the keyboard.</figcaption></figure>
+</section>
+<section aria-labelledby="how"><h2 id="how">How it works</h2>
+<p class="intro">Mach 2 draws on what research says about learning times tables by heart: recalling answers from memory, practicing repeatedly over time, and building on facts you already know.</p>
+<div class="card"><h3>Play against the clock to practice</h3>
+<p>Level 1 gives you plenty of time to answer. You get less time at each new level, and the problems you struggle with come up more often. A round has 25 problems and takes about one to four minutes. You can also play without a timer. By the time you pass level 10, you’ll know your times tables well.</p></div>
+<div class="card map"><div><h3>The Mastery Map shows what you know</h3>
+<p>The map has one square for each problem in the times tables. The color shows how quickly and accurately you answer: green for problems you’ve mastered, pink for those that need more practice. Tap a square to see how long you usually take, and how many of your latest answers were wrong. Children and parents can see at a glance which problems need more practice. As you master more problems, more of the map turns green.</p></div>
+<img src="bilder/en-rutene.jpg" width="1206" height="1090" alt="The squares of the Mastery Map, from 2 to 10 both ways. Most are green with a check mark or a paper plane. 7 × 8 and 8 × 7 are pink with an exclamation mark, 6 × 7 and 7 × 6 are orange, three are light blue, and six are dark because they have too few answers."></div>
+<div class="grid">
+<div class="card"><h3>Practice</h3>
+<p>Practice lets you choose which problems to work on. Many of the hardest ones come with a tip on how to work them out from easier problems, such as 7 × 9 = 7 × 10 − 7.</p></div>
+<div class="card"><h3>Read aloud and voice</h3>
+<p>On iOS 26 or later, you can answer with your voice instead of typing. The app can also read each problem aloud. Both features can be especially helpful for people with low vision or reading difficulties.</p></div>
+<div class="card"><h3>Follow your progress day by day</h3>
+<p>A graph in the Mastery Map shows your progress, and you can set a daily reminder. On iPhone and iPad, there’s also a widget with your daily streak.</p></div>
+</div></section>
+<section aria-labelledby="plans"><h2 id="plans">Free and Expert</h2>
+<div class="grid">
+<div class="card"><h3>Free</h3>
+<ul>
+  <li>The first 10 of the 13 levels in the 10×10 Times Table. That’s enough to know your times tables well.</li>
+  <li>Practice, playing without a timer, tips and the Mastery Map.</li>
+  <li>Read aloud, and answering with your voice on iPhone and iPad.</li>
+  <li>Up to four players on one device, each with their own progress.</li>
+</ul></div>
+<div class="card expert"><h3>Ready for Mach 2? Expert adds more challenges if you want to get even better</h3>
+<ul>
+  <li>Levels 11–13 in the 10×10 Times Table. Level 13 is Mach 2: you have just a second and a half to type each answer.</li>
+  <li>The bigger times tables, all the way up to 20 × 20.</li>
+  <li>Division, such as 56 ÷ 8 = 7.</li>
+</ul>
+<p>You pay once, and there’s no subscription. The purchase works on iPhone, iPad and Mac, and can be shared with Family Sharing. Expert costs $1.99 in the US. If you live elsewhere, check the price in your App Store.</p></div>
+</div></section>
+<section aria-labelledby="safe"><h2 id="safe">Safe for children and teens</h2>
+<ul>
+  <li>No ads.</li>
+  <li>No account and no sign-in.</li>
+  <li>No tracking and no analytics in the app.</li>
+  <li>Any data the app stores stays on your device and is never sent to us.</li>
+  <li>The microphone is used only if you choose to answer with your voice, and your voice is processed on the device.</li>
+  <li>Purchases are handled by Apple.</li>
+</ul></section>
+<section aria-labelledby="fit"><h2 id="fit">Is it right for you?</h2>
+<div class="grid">
+<div class="card"><h3>Yes, if</h3>
+<ul>
+  <li>your teen struggles with math because the times tables never stuck, and wants an app that doesn’t feel childish,</li>
+  <li>you want to be able to recall the answers quickly and correctly,</li>
+  <li>you help with homework and find that your times tables don’t come as easily as they used to, or</li>
+  <li>several people in your family will practice on one device.</li>
+</ul></div>
+<div class="card"><h3>Choose something else if</h3>
+<ul>
+  <li>the player doesn’t know basic multiplication yet. Mach 2 drills the answers, but doesn’t teach multiplication from the beginning.</li>
+  <li>you want a game with no clock at all. You can practice without a timer in Mach 2, but new levels only unlock against the clock.</li>
+  <li>you’re a teacher and need an overview of a class. There’s no teacher view, and you can’t follow students’ progress from another device.</li>
+  <li>you want to practice addition and subtraction. Mach 2 has only multiplication, and division in Expert.</li>
+</ul></div>
+</div></section>
+<section aria-labelledby="qa"><h2 id="qa">Questions and answers</h2>
 <h3>Does the app work without an internet connection?</h3>
-<p>Yes, with two exceptions: buying or restoring Expert needs a connection to the App Store, and the first time you turn on “Answer with Your Voice”, your device may need to download speech recognition for your language from Apple.</p>
-
-<h2>Privacy</h2>
-<p><a href="https://hallvardfanebust-dev.github.io/mach2-app/privacy.html">Privacy Policy (English)</a> · <a href="https://hallvardfanebust-dev.github.io/mach2-app/personvern.html">Personvernerklæring (norsk)</a></p>
-
+<p>Yes, with two exceptions: you need an internet connection to buy or restore Expert, and the first time you turn on “Answer with Your Voice”, your device may need to download Apple’s speech recognition for your language.</p>
+<h3>What does it cost?</h3>
+<p>The app is free to download, and levels 1–10 of the 10×10 Times Table are free to play. Expert is a one-time purchase and costs $1.99 in the US. If you live elsewhere, check the price in your App Store.</p>
+<h3>I bought Expert before. How do I get it back?</h3>
+<p>Tap “Restore Purchases” on the Expert screen or in Settings, using the same Apple Account as when you bought it.</p>
+<h3>Which devices does it work on?</h3>
+<p>iPhone and iPad with iOS or iPadOS 18 or later, and Mac with macOS 15 or later.</p>
+<h3>Does my progress move to another device?</h3>
+<p>Not by itself. The app doesn’t sync with iCloud. The Expert purchase does work on all your devices.</p>
+<h3>Why can’t I find “Answer with Your Voice”?</h3>
+<p>It needs an iPhone or iPad with iOS or iPadOS 26 or later, with the device’s language set to one of the app’s 18 languages. It’s not available on Mac.</p>
+<h3>Why do I see a microphone with a warning sign and “Use the keys”?</h3>
+<p>It means Mach 2 could not use the microphone in this round, so it can’t hear spoken answers. The round goes on as usual: answer with the keys. You have the same amount of time. The app will try the microphone again in the next round.</p>
+<p>This can happen if Mach 2 doesn’t have permission to use the microphone, if another app or a call is using the audio, or if the audio stopped during the round and couldn’t start again.</p>
+<p>For parents: in the device’s Settings, under Privacy &amp; Security → Microphone, check that Mach 2 is turned on. End any call or app that uses the microphone, and start a new round.</p></section>
+<section aria-labelledby="contact"><h2 id="contact">Contact</h2>
+<p>For questions or to report a bug, email <a href="mailto:mach2.support@gmail.com">mach2.support@gmail.com</a>. If you are reporting a problem, please mention your device and its iOS, iPadOS or macOS version. How we handle your email is described in the privacy policy.</p>
+<p><a href="privacy.html" lang="en" hreflang="en">Privacy Policy (English)</a> · <a href="personvern.html" lang="nb" hreflang="nb">Personvernerklæring (norsk)</a></p></section>
+</main>
 <footer>
 <p>Mach 2 · Hallvard Fanebust · Norway</p>
+<p>Apple, the Apple logo, iPhone, iPad, Mac and App Store are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
 </footer>
-
 </body>
 </html>
